@@ -45,41 +45,51 @@ const AppShell: React.FC = () => {
   }, [location]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-parchment-100 text-charcoal-900 transition-colors duration-200 dark:bg-charcoal-950 dark:text-parchment-100">
-      <AnimatePresence>{booting && <LoadingScreen />}</AnimatePresence>
-
-      <Navbar theme={theme} onToggleTheme={toggleTheme} />
-
-      <div className="flex-1">
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={location.pathname}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.18 }}
-          >
-            <Routes location={location}>
-              <Route
-                path="/"
-                element={
-                  <HomePage
-                    repos={repos}
-                    syncSource={syncSource}
-                    syncedAt={syncedAt}
-                    isSyncing={isSyncing}
-                    onRefreshGitHub={() => syncGitHub(true)}
-                  />
-                }
-              />
-              <Route path="/journey" element={<JourneyPage />} />
-              <Route path="*" element={<NotFoundPage />} />
-            </Routes>
-          </motion.div>
-        </AnimatePresence>
+    <div className="relative isolate min-h-screen bg-white text-charcoal-900 transition-colors duration-200 dark:bg-charcoal-950 dark:text-parchment-100">
+      <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center overflow-hidden">
+        <img
+          src="/media/zm-logo-watermark.png"
+          alt=""
+          className="w-[min(72vw,760px)] opacity-[0.045] dark:opacity-[0.035]"
+        />
       </div>
 
-      <Footer />
+      <div className="relative z-10 flex min-h-screen flex-col">
+        <AnimatePresence>{booting && <LoadingScreen />}</AnimatePresence>
+
+        <Navbar theme={theme} onToggleTheme={toggleTheme} />
+
+        <div className="flex-1">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={location.pathname}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.18 }}
+            >
+              <Routes location={location}>
+                <Route
+                  path="/"
+                  element={
+                    <HomePage
+                      repos={repos}
+                      syncSource={syncSource}
+                      syncedAt={syncedAt}
+                      isSyncing={isSyncing}
+                      onRefreshGitHub={() => syncGitHub(true)}
+                    />
+                  }
+                />
+                <Route path="/journey" element={<JourneyPage />} />
+                <Route path="*" element={<NotFoundPage />} />
+              </Routes>
+            </motion.div>
+          </AnimatePresence>
+        </div>
+
+        <Footer />
+      </div>
     </div>
   );
 };

@@ -54,7 +54,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
   const isJourney = location.pathname === '/journey';
 
   return (
-    <header className="sticky top-0 z-40 border-b border-parchment-300/80 bg-parchment-100/90 backdrop-blur-md dark:border-charcoal-800 dark:bg-charcoal-950/90">
+    <header className="sticky top-0 z-40 border-b border-parchment-300/80 bg-white/90 backdrop-blur-md dark:border-charcoal-800 dark:bg-charcoal-950/90">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
           to="/"

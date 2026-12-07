@@ -6,8 +6,10 @@ import {
   Linkedin,
   Mail,
   MessageCircle,
+  Phone,
   Send,
   Share2,
+  Youtube,
 } from 'lucide-react';
 import { portfolioConfig, SocialLinkConfig } from '../config/portfolioConfig';
 
@@ -68,6 +70,8 @@ export const ContactSection: React.FC = () => {
       case 'whatsapp':
       case 'telegram':
         return <MessageCircle className="h-4 w-4" />;
+      case 'youtube':
+        return <Youtube className="h-4 w-4" />;
       default:
         return <Share2 className="h-4 w-4" />;
     }
@@ -114,6 +118,17 @@ export const ContactSection: React.FC = () => {
                 {copiedEmail ? 'Copied' : 'Copy'}
               </button>
             </div>
+
+            <a
+              href={`tel:${portfolioConfig.contact.phone}`}
+              className="mt-2 flex items-center gap-3 rounded-xl border border-parchment-300 bg-parchment-50 px-4 py-3 transition-colors hover:border-olive-500 dark:border-charcoal-700 dark:bg-charcoal-900 dark:hover:border-olive-400"
+            >
+              <Phone className="h-4 w-4 text-olive-700 dark:text-olive-400" />
+              <span>
+                <span className="block font-mono text-[10px] uppercase text-slate-muted dark:text-slate-soft">Phone</span>
+                <span className="font-mono text-xs font-semibold text-charcoal-900 dark:text-parchment-100">{portfolioConfig.contact.phone}</span>
+              </span>
+            </a>
 
             {/* Social Directory */}
             <div className="mt-6">

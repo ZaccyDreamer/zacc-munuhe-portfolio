@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="border-t border-parchment-300 bg-parchment-50 dark:border-charcoal-800 dark:bg-charcoal-950">
+    <footer className="border-t border-parchment-300 bg-white/95 dark:border-charcoal-800 dark:bg-charcoal-950">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-12">
           <div className="md:col-span-5">

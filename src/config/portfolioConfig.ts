@@ -7,6 +7,7 @@ export interface SocialLinkConfig {
     | 'facebook'
     | 'tiktok'
     | 'twitter'
+    | 'youtube'
     | 'telegram'
     | 'whatsapp';
   label: string;
@@ -161,6 +162,7 @@ export const portfolioConfig = {
 
   contact: {
     email: 'zaccmunuhe7@gmail.com',
+    phone: '+254798581825',
     // Configure WhatsApp E.164 digits without '+' (e.g., '2547XXXXXXXX') to activate click-to-chat.
     whatsappNumber: '',
     headline: 'Let’s collaborate on embedded hardware, software engineering, or technical research.',
@@ -198,28 +200,34 @@ export const portfolioConfig = {
       url: null,
       handle: 'Configure whatsappNumber in portfolioConfig.ts',
       configured: false,
-      note: 'Click-to-chat activates automatically once number is configured.',
     },
     {
       id: 'instagram',
       label: 'Instagram',
-      url: null,
-      handle: 'Add handle in portfolioConfig.ts',
-      configured: false,
+      url: 'https://www.instagram.com/zaccydreamer/',
+      handle: '@zaccydreamer',
+      configured: true,
     },
     {
       id: 'twitter',
       label: 'X (Twitter)',
-      url: null,
-      handle: 'Add handle in portfolioConfig.ts',
-      configured: false,
+      url: 'https://x.com/zaccy391550',
+      handle: '@zaccy391550',
+      configured: true,
     },
     {
       id: 'tiktok',
       label: 'TikTok',
-      url: null,
-      handle: 'Add handle in portfolioConfig.ts',
-      configured: false,
+      url: 'https://www.tiktok.com/@userzaccydreamer?lang=en',
+      handle: '@userzaccydreamer',
+      configured: true,
+    },
+    {
+      id: 'youtube',
+      label: 'YouTube',
+      url: 'https://www.youtube.com/@zaccmunuhe3633',
+      handle: '@zaccmunuhe3633',
+      configured: true,
     },
     {
       id: 'telegram',

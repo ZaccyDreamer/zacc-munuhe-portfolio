@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Compass, Cpu, Download, Mail, MapPin } from 'lucide-react';
 import { portfolioConfig } from '../config/portfolioConfig';
+import { BrandMark } from './BrandMark';
 
 export const HeroSection: React.FC = () => {
   const interests = portfolioConfig.hero.typingInterests;
@@ -77,9 +78,12 @@ export const HeroSection: React.FC = () => {
               <p className="font-mono text-xs uppercase tracking-[0.22em] text-bronze-500 dark:text-bronze-300">
                 {portfolioConfig.brand.tagline}
               </p>
-              <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-charcoal-900 sm:text-5xl dark:text-parchment-50">
-                Zacc Munuhe
-              </h1>
+              <div className="mt-2 flex items-center gap-3">
+                <BrandMark size={54} className="rounded-xl" />
+                <h1 className="font-display text-4xl font-bold tracking-tight text-charcoal-900 sm:text-5xl dark:text-parchment-50">
+                  Zacc Munuhe
+                </h1>
+              </div>
             </div>
 
             <p className="mt-4 max-w-2xl font-display text-xl font-medium leading-snug text-charcoal-800 sm:text-2xl dark:text-parchment-200">

@@ -39,7 +39,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       />
 
       {/* Compact Workbench Switcher Bar so visitors can jump cleanly without endless scrolling */}
-      <div className="border-b border-parchment-300/70 bg-parchment-200/40 dark:border-charcoal-800 dark:bg-charcoal-900/40">
+      <div className="border-b border-parchment-300/70 bg-white/70 dark:border-charcoal-800 dark:bg-charcoal-900/40">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           <span className="font-mono text-[11px] uppercase tracking-wider text-slate-muted dark:text-slate-soft">
             LAB &amp; DEPLOYMENT WORKBENCH //
