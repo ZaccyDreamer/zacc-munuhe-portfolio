@@ -164,7 +164,7 @@ export const portfolioConfig = {
     email: 'zaccmunuhe7@gmail.com',
     phone: '+254798581825',
     // Configure WhatsApp E.164 digits without '+' (e.g., '2547XXXXXXXX') to activate click-to-chat.
-    whatsappNumber: '',
+    whatsappNumber: '254798581825',
     headline: 'Let’s collaborate on embedded hardware, software engineering, or technical research.',
     subtext:
       'Open to engineering internships, student innovation collaborations, robotics & IoT prototyping, and full-stack software projects in Nairobi and globally.',
@@ -232,16 +232,16 @@ export const portfolioConfig = {
     {
       id: 'telegram',
       label: 'Telegram',
-      url: null,
-      handle: 'Add handle in portfolioConfig.ts',
-      configured: false,
+      url: 'http://t.me/Zaccydreamer',
+      handle: '@Zaccydreamer',
+      configured: true,
     },
     {
       id: 'facebook',
       label: 'Facebook',
-      url: null,
-      handle: 'Add handle in portfolioConfig.ts',
-      configured: false,
+      url: 'https://www.facebook.com/ZaccyDreamer',
+      handle: 'ZaccyDreamer',
+      configured: true,
     },
   ] as SocialLinkConfig[],
 
