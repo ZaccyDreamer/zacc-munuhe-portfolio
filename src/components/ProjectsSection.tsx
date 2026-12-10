@@ -68,7 +68,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
               Projects &amp; Prototypes
             </h2>
             <p className="mt-1.5 max-w-2xl text-sm text-slate-muted dark:text-slate-soft">
-              Automatically synchronized with{' '}
+              Projects sync from{' '}
               <a
                 href="https://github.com/ZaccyDreamer"
                 target="_blank"
@@ -76,8 +76,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                 className="font-mono text-olive-700 underline decoration-olive-600/40 underline-offset-4 hover:text-bronze-500 dark:text-olive-400"
               >
                 github.com/ZaccyDreamer
-              </a>{' '}
-              with curated engineering dossiers. Prototypes and MVPs are labelled transparently.
+              </a>. MVPs and prototypes are labelled.
             </p>
           </div>
 
@@ -224,7 +223,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                       onClick={() => setActiveModalProject(project)}
                       className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-olive-700 transition-colors hover:text-bronze-500 dark:text-olive-400 dark:hover:text-bronze-300"
                     >
-                      Inspect Dossier
+                      Details
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </button>
 

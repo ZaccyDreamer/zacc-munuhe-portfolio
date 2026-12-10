@@ -70,9 +70,9 @@ export const CURATED_DOSSIERS: CuratedProjectDossier[] = [
   {
     id: 'connect-all-alumni',
     repoName: 'CONNECT-ALL-ALUMNI',
-    title: 'CONNECT ALL ALUMNI — Alumni Networking Platform',
+    title: 'Connect All Alumni',
     shortDescription:
-      'Full-stack PERN alumni network connecting graduates and students through shared schools, workplaces, posts, and real-time chat.',
+      'An alumni network to find peers by school or workplace, share updates, and chat.',
     category: 'Web Development',
     featured: true,
     status: 'MVP / Development',
@@ -92,9 +92,9 @@ export const CURATED_DOSSIERS: CuratedProjectDossier[] = [
   {
     id: 'dreamopps-intelligence',
     repoName: 'DreamOpps-Intelligence',
-    title: 'DreamOpps Intelligence — Student Opportunity Discovery MVP',
+    title: 'DreamOpps Intelligence',
     shortDescription:
-      'Explainable student opportunity matcher for scholarships, internships, fellowships, and grants with application tracking.',
+      'Matches students with scholarships, internships, fellowships, and grants, with eligibility insights and application tracking.',
     category: 'AI / Machine Learning',
     featured: true,
     status: 'MVP / Development',
@@ -116,7 +116,7 @@ export const CURATED_DOSSIERS: CuratedProjectDossier[] = [
     repoName: 'peniel_web',
     title: 'Peniel Prizac Investments Website',
     shortDescription:
-      'Multi-page static business website for Peniel Prizac Investments, a Kenyan land and property sales company.',
+      'A responsive property website showcasing land listings and inquiry options for a Kenyan real estate company.',
     category: 'Web Development',
     featured: true,
     status: 'Deployed Website',
@@ -137,9 +137,9 @@ export const CURATED_DOSSIERS: CuratedProjectDossier[] = [
   {
     id: 'acoustic-tomography',
     repoName: 'greensense2',
-    title: 'Spatiotemporal Acoustic Tomography Sensor Array',
+    title: 'Acoustic Tomography Sensor Array',
     shortDescription:
-      'Experimental 3D thermal/wind mapping using ultrasonic Time-of-Flight physics, LM358 op-amps, 4 Pico W nodes, and an ESP32 master AP.',
+      'Experimental air mapping with four Pico W sensor nodes, LM358 signal conditioning, and an ESP32 master.',
     category: 'Experimental Projects',
     featured: true,
     status: 'Experimental Prototype',
@@ -158,9 +158,9 @@ export const CURATED_DOSSIERS: CuratedProjectDossier[] = [
   {
     id: 'greensense-pro-rt',
     repoName: 'greensense',
-    title: 'GreenSense Pro RT — Real-Time Ultrasonic Telemetry',
+    title: 'GreenSense Pro RT',
     shortDescription:
-      'Distributed C firmware for Raspberry Pi Pico W delivering 500ms ultrasonic temperature telemetry to a live embedded web dashboard.',
+      'Pico W sensors stream ultrasonic temperature readings to a live dashboard every 500 ms.',
     category: 'Embedded Systems',
     featured: true,
     status: 'Working Prototype',
