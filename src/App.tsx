@@ -6,6 +6,7 @@ import { Footer } from './components/Footer';
 import { LoadingScreen } from './components/LoadingScreen';
 import { HomePage } from './pages/HomePage';
 import { JourneyPage } from './pages/JourneyPage';
+import { GalleryPage } from './pages/GalleryPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { useTheme } from './hooks/useTheme';
 import { GITHUB_FALLBACK_REPOS, GitHubRepoItem } from './data/githubFallback';
@@ -82,6 +83,7 @@ const AppShell: React.FC = () => {
                   }
                 />
                 <Route path="/journey" element={<JourneyPage />} />
+                <Route path="/gallery" element={<GalleryPage />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </motion.div>

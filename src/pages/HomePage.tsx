@@ -2,8 +2,6 @@ import React from 'react';
 import { HeroSection } from '../components/HeroSection';
 import { AboutSection } from '../components/AboutSection';
 import { ProjectsSection } from '../components/ProjectsSection';
-import { MediaGallerySection } from '../components/MediaGallerySection';
-import { LeadershipSection } from '../components/LeadershipSection';
 import { ContactSection } from '../components/ContactSection';
 import { GitHubRepoItem } from '../data/githubFallback';
 
@@ -34,8 +32,6 @@ export const HomePage: React.FC<HomePageProps> = ({
         onRefreshGitHub={onRefreshGitHub}
       />
 
-      <MediaGallerySection />
-      <LeadershipSection />
       <ContactSection />
     </main>
   );

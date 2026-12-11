@@ -52,6 +52,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
   };
 
   const isJourney = location.pathname === '/journey';
+  const isGallery = location.pathname === '/gallery';
 
   return (
     <header className="sticky top-0 z-40 border-b border-parchment-300/80 bg-white/90 backdrop-blur-md dark:border-charcoal-800 dark:bg-charcoal-950/90">
@@ -78,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
             type="button"
             onClick={() => navigateToSection('home')}
             className={`rounded-md px-3 py-1.5 font-mono text-xs font-medium tracking-wider transition-colors ${
-              !isJourney
+              !isJourney && !isGallery
                 ? 'text-charcoal-900 hover:bg-parchment-200/70 dark:text-parchment-100 dark:hover:bg-charcoal-850'
                 : 'text-slate-muted hover:text-charcoal-900 dark:text-slate-soft dark:hover:text-parchment-100'
             }`}
@@ -118,21 +119,20 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                     Embedded, AI/ML, Rust &amp; CAD repositories
                   </span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => navigateToSection('media-gallery')}
-                  className="flex w-full flex-col rounded-md px-3 py-2 text-left transition-colors hover:bg-parchment-200/70 dark:hover:bg-charcoal-800"
-                >
-                  <span className="text-xs font-semibold text-charcoal-900 dark:text-parchment-100">
-                    Media &amp; Lab Gallery
-                  </span>
-                  <span className="text-[11px] text-slate-muted dark:text-slate-soft">
-                    Bench photos, demos &amp; UNMTA events
-                  </span>
-                </button>
               </div>
             )}
           </div>
+
+          <Link
+            to="/gallery"
+            className={`rounded-md px-3 py-1.5 font-mono text-xs font-medium tracking-wider transition-colors ${
+              isGallery
+                ? 'bg-olive-600/15 text-olive-700 dark:bg-olive-400/15 dark:text-olive-400'
+                : 'text-slate-muted hover:bg-parchment-200/70 hover:text-charcoal-900 dark:text-slate-soft dark:hover:bg-charcoal-850 dark:hover:text-parchment-100'
+            }`}
+          >
+            Gallery
+          </Link>
 
           <Link
             to="/journey"
@@ -184,8 +184,6 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
               { label: 'HOME', id: 'home' },
               { label: 'ABOUT', id: 'about' },
               { label: 'PROJECTS', id: 'projects' },
-              { label: 'MEDIA GALLERY', id: 'media-gallery' },
-              { label: 'LEADERSHIP', id: 'leadership' },
             ].map((item) => (
               <button
                 key={item.id}
@@ -196,6 +194,12 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                 {item.label}
               </button>
             ))}
+            <Link
+              to="/gallery"
+              className="rounded-md px-3 py-2 font-mono text-xs tracking-wider text-charcoal-800 hover:bg-parchment-200 dark:text-parchment-200 dark:hover:bg-charcoal-800"
+            >
+              Gallery
+            </Link>
             <Link
               to="/journey"
               className="rounded-md px-3 py-2 font-mono text-xs font-semibold tracking-wider text-olive-700 hover:bg-olive-600/10 dark:text-olive-400"

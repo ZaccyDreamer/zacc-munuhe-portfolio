@@ -68,13 +68,12 @@ export const Footer: React.FC = () => {
               >
                 Projects
               </button>
-              <button
-                type="button"
-                onClick={() => jumpTo('media-gallery')}
-                className="text-left text-slate-muted hover:text-bronze-500 dark:text-slate-soft dark:hover:text-bronze-300"
+              <Link
+                to="/gallery"
+                className="text-slate-muted hover:text-bronze-500 dark:text-slate-soft dark:hover:text-bronze-300"
               >
-                Project Gallery
-              </button>
+                Gallery
+              </Link>
               <Link
                 to="/journey"
                 className="text-slate-muted hover:text-bronze-500 dark:text-slate-soft dark:hover:text-bronze-300"
