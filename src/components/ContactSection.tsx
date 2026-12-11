@@ -139,7 +139,7 @@ export const ContactSection: React.FC = () => {
                 {resolvedSocials.filter((social) => social.configured && social.url).map((social) => (
                     <a
                       key={social.id}
-                      href={social.url}
+                      href={social.url ?? undefined}
                       target={social.id === 'email' ? undefined : '_blank'}
                       rel={social.id === 'email' ? undefined : 'noreferrer'}
                       aria-label={`${social.label}: ${social.handle}`}
