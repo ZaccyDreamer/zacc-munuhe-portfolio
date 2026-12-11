@@ -133,46 +133,23 @@ export const ContactSection: React.FC = () => {
             {/* Social Directory */}
             <div className="mt-6">
               <p className="font-mono text-[11px] uppercase tracking-wider text-slate-muted dark:text-slate-soft">
-                Verified &amp; Configurable Social Channels
+                Find me online
               </p>
-              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {resolvedSocials.map((social) =>
-                  social.configured && social.url ? (
+              <div className="mt-3 flex flex-wrap gap-2">
+                {resolvedSocials.filter((social) => social.configured && social.url).map((social) => (
                     <a
                       key={social.id}
                       href={social.url}
                       target={social.id === 'email' ? undefined : '_blank'}
                       rel={social.id === 'email' ? undefined : 'noreferrer'}
-                      className="flex items-center gap-2.5 rounded-lg border border-parchment-300 bg-parchment-50 px-3 py-2.5 transition-colors hover:border-olive-500 dark:border-charcoal-700 dark:bg-charcoal-900 dark:hover:border-olive-400"
+                      aria-label={`${social.label}: ${social.handle}`}
+                      title={social.handle}
+                      className="inline-flex items-center gap-2 rounded-full border border-parchment-300 bg-parchment-50 px-3 py-2 text-xs font-medium text-charcoal-900 transition-colors hover:border-olive-500 dark:border-charcoal-700 dark:bg-charcoal-900 dark:text-parchment-100 dark:hover:border-olive-400"
                     >
                       <span className="text-olive-700 dark:text-olive-400">{renderIcon(social.id)}</span>
-                      <div className="min-w-0">
-                        <p className="text-xs font-semibold text-charcoal-900 dark:text-parchment-100">
-                          {social.label}
-                        </p>
-                        <p className="truncate font-mono text-[10px] text-slate-muted dark:text-slate-soft">
-                          {social.handle}
-                        </p>
-                      </div>
+                      {social.label}
                     </a>
-                  ) : (
-                    <div
-                      key={social.id}
-                      title="Edit src/config/portfolioConfig.ts to activate this channel"
-                      className="flex items-center gap-2.5 rounded-lg border border-dashed border-parchment-300/80 bg-parchment-50/40 px-3 py-2.5 opacity-75 dark:border-charcoal-800 dark:bg-charcoal-900/40"
-                    >
-                      <span className="text-slate-muted dark:text-slate-soft">{renderIcon(social.id)}</span>
-                      <div className="min-w-0">
-                        <p className="text-xs font-medium text-charcoal-800 dark:text-parchment-200">
-                          {social.label}
-                        </p>
-                        <p className="truncate font-mono text-[10px] text-slate-muted dark:text-slate-soft">
-                          Placeholder · Not linked yet
-                        </p>
-                      </div>
-                    </div>
-                  )
-                )}
+                ))}
               </div>
             </div>
           </div>

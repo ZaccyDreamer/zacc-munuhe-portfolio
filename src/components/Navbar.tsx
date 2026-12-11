@@ -120,18 +120,6 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
                 </button>
                 <button
                   type="button"
-                  onClick={() => navigateToSection('web-showcase')}
-                  className="flex w-full flex-col rounded-md px-3 py-2 text-left transition-colors hover:bg-parchment-200/70 dark:hover:bg-charcoal-800"
-                >
-                  <span className="text-xs font-semibold text-charcoal-900 dark:text-parchment-100">
-                    Software &amp; Web Deployments
-                  </span>
-                  <span className="text-[11px] text-slate-muted dark:text-slate-soft">
-                    Live sites &amp; full-stack platforms
-                  </span>
-                </button>
-                <button
-                  type="button"
                   onClick={() => navigateToSection('media-gallery')}
                   className="flex w-full flex-col rounded-md px-3 py-2 text-left transition-colors hover:bg-parchment-200/70 dark:hover:bg-charcoal-800"
                 >
@@ -145,14 +133,6 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
               </div>
             )}
           </div>
-
-          <button
-            type="button"
-            onClick={() => navigateToSection('engineering')}
-            className="rounded-md px-3 py-1.5 font-mono text-xs font-medium tracking-wider text-slate-muted transition-colors hover:bg-parchment-200/70 hover:text-charcoal-900 dark:text-slate-soft dark:hover:bg-charcoal-850 dark:hover:text-parchment-100"
-          >
-            ENGINEERING
-          </button>
 
           <Link
             to="/journey"
@@ -204,8 +184,6 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
               { label: 'HOME', id: 'home' },
               { label: 'ABOUT', id: 'about' },
               { label: 'PROJECTS', id: 'projects' },
-              { label: 'ENGINEERING & 3D CAD', id: 'engineering' },
-              { label: 'SOFTWARE & WEB', id: 'web-showcase' },
               { label: 'MEDIA GALLERY', id: 'media-gallery' },
               { label: 'LEADERSHIP', id: 'leadership' },
             ].map((item) => (

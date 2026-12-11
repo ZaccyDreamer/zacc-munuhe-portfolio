@@ -70,10 +70,10 @@ export const Footer: React.FC = () => {
               </button>
               <button
                 type="button"
-                onClick={() => jumpTo('engineering')}
+                onClick={() => jumpTo('media-gallery')}
                 className="text-left text-slate-muted hover:text-bronze-500 dark:text-slate-soft dark:hover:text-bronze-300"
               >
-                Engineering &amp; CAD
+                Project Gallery
               </button>
               <Link
                 to="/journey"
